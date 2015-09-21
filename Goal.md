@@ -1,1 +1,1 @@
-Creating this git is just for learn android app develop,will record the process of develop.
+Creating this git is just for learning android app development,will record the process of develop.
